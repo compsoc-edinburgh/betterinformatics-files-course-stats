@@ -1,0 +1,16 @@
+[project]
+name = "course-stats"
+version = "0.1.0"
+description = "Extract and analyze University of Edinburgh Informatics course statistics and organiser information"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "boto3>=1.35.84",
+    "camelot-py>=1.0.9",
+    "pandas>=2.3.2",
+    "psycopg2-binary>=2.9.10",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+    "tqdm>=4.67.1",
+]
